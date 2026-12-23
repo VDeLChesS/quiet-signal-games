@@ -35,7 +35,7 @@
     const shot = project.screenshots[0];
     return `
       <a class="card" href="#${esc(project.id)}" data-id="${esc(project.id)}">
-        <span class="stage" style="background:${esc(project.color)}">
+        <span class="stage${project.wide ? " wide" : ""}" style="background:${esc(project.color)}">
           <img src="${esc(shot.src)}" alt="${esc(shot.alt)}">
         </span>
         <span class="row"><strong>${esc(project.name)}</strong>${statusBadge(project)}</span>
@@ -160,6 +160,7 @@
       return;
     }
     popup.innerHTML = popupHtml(project);
+    popup.classList.toggle("wide", Boolean(project.wide));
     if (!popup.open) popup.showModal();
     popup.scrollTop = 0;
   }
