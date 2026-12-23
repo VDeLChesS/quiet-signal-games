@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. Nothing to install or build. Open `index.html` i
 | --- | --- |
 | Projects: text, status, links, screenshots | `js/projects.js` |
 | Homepage intro, about text, email address | `index.html` (search for `EDIT`) |
+| Donation link | `SUPPORT_LINK` in `js/projects.js` |
 | Colours | top of `css/style.css` |
 | Privacy policies | `privacy/` |
 
@@ -57,6 +58,14 @@ links: { play: "https://play.google.com/store/apps/details?id=YOUR.PACKAGE.NAME"
 
 Copy `privacy/template.html` to `privacy/my-game.html`, edit every highlighted part, remove the
 `noindex` line, then add `privacy: "privacy/my-game.html"` to the project. It is linked in the footer.
+
+## Turn on the donation button
+
+Paste the address of your donation page in `js/projects.js`. The button and the menu link appear by themselves:
+
+```js
+const SUPPORT_LINK = "https://ko-fi.com/YOUR-NAME";
+```
 
 ## Publish for free with GitHub Pages
 

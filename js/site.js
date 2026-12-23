@@ -191,6 +191,10 @@
   $("#sample-note").hidden = !PROJECTS.some(p => p.sample);
   $("#policies").innerHTML = PROJECTS.filter(p => p.privacy)
     .map(p => `<a href="${esc(p.privacy)}">${esc(p.name)} privacy policy</a>`).join("");
+  if (SUPPORT_LINK) {
+    $("#donate").href = SUPPORT_LINK;
+    document.querySelectorAll("[data-donate]").forEach(el => { el.hidden = false; });
+  }
   showFilters();
   showCards();
   syncWithAddress();

@@ -3,7 +3,7 @@
 
   id           Short name for the link: lowercase letters, numbers and hyphens.
                yoursite/#rootbound opens that project directly.
-               Do not use "top", "projects" or "about".
+               Do not use "top", "projects", "about" or "support".
   status       "live", "testing" or "development".
   color        Background colour behind the screenshots.
   screenshots  The first one is shown on the card.
@@ -14,6 +14,10 @@
   updates      Optional. Newest first.
   sample       Marks placeholder data. Leave it out of your real projects.
 */
+// Your donation page, for example "https://ko-fi.com/YOUR-NAME".
+// While this is empty, the donation button and its menu link stay hidden.
+const SUPPORT_LINK = "";
+
 const PROJECTS = [
   {
     id: "rootbound",

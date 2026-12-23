@@ -66,10 +66,12 @@ nav a:hover { text-decoration: underline; }
 .status { padding: 3px 12px; border-radius: 14px; background: var(--panel); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .status.live { background: var(--signal); color: var(--night); }
 
-/* About and footer */
+/* About, support and footer */
+[hidden] { display: none !important; }
 .about { background: var(--signal); color: var(--night); padding-block: 72px; }
-.about .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 64px; }
-.about p { font-size: 19px; max-width: 60ch; }
+.support { padding-block: 72px 40px; }
+.about .wrap, .support .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 64px; }
+.about p, .support p { font-size: 19px; max-width: 60ch; }
 .about p:last-child { margin: 0; }
 .about :focus-visible { outline-color: var(--night); }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-block: 32px; color: var(--muted); font-size: 15px; }
@@ -127,4 +129,15 @@ dialog.wide .details { grid-column: 1; grid-row: 2; }
   html { scroll-behavior: auto; }
   .waves circle { animation: none; }
   .stage img { transition: none; }
+}
+
+/* Small phones: keep the menu on one line */
+@media (max-width: 480px) {
+  nav { gap: 14px; font-size: 15px; }
+  nav .brand { font-size: 16px; white-space: nowrap; }
+  nav a { margin-inline: 0; padding-inline: 0; }
+}
+/* Very narrow phones: the title right below already shows the name */
+@media (max-width: 350px) {
+  nav .brand { display: none; }
 }
