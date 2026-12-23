@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quiet Signal Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Small Android games and apps by a one-person hobby studio. Made for fun, not for profit.">
+<meta property="og:title" content="Quiet Signal Games">
+<meta property="og:description" content="Small Android games and apps by a one-person hobby studio.">
+<meta name="theme-color" content="#0d2028">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <svg class="scene" viewBox="0 0 1440 720" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <g fill="#f6e9e2">
+      <circle cx="640" cy="120" r="2"/><circle cx="770" cy="60" r="1.5"/><circle cx="840" cy="210" r="2"/>
+      <circle cx="930" cy="110" r="1.5"/><circle cx="1010" cy="50" r="2.5"/><circle cx="1330" cy="90" r="2"/>
+      <circle cx="1390" cy="210" r="1.5"/><circle cx="560" cy="260" r="1.5"/>
+      <circle cx="380" cy="50" r="1.5"/><circle cx="200" cy="90" r="2"/><circle cx="90" cy="210" r="1.5"/>
+    </g>
+    <!-- Signal waves -->
+    <g class="waves" fill="none" stroke="#ffb39c" stroke-width="3">
+      <circle cx="1160" cy="212" r="46"/><circle cx="1160" cy="212" r="100"/>
+      <circle cx="1160" cy="212" r="164"/><circle cx="1160" cy="212" r="238"/>
+    </g>
+    <!-- Hills, far to near -->
+    <path fill="#8d5c6d" d="M0 560C160 500 280 520 420 548S700 470 860 500s240 40 340 4 170-24 240-6v222H0z"/>
+    <path fill="#4e4a5f" d="M0 610c180-60 330-30 500-6s280-70 460-50 300 50 480 0v166H0z"/>
+    <path fill="#23404b" d="M620 720c150-90 330-200 540-200 130 0 210 50 280 86v114z"/>
+    <path fill="#2f5560" d="M1160 520c130 0 210 50 280 86v22c-80-46-160-88-280-88-190 0-350 84-480 146 140-84 300-166 480-166z"/>
+    <!-- Mast -->
+    <g stroke="#0d2028" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M1160 212 1118 526M1160 212l42 314M1147 310h26M1138 376h44M1129 444h62"/>
+      <path stroke-width="4" d="m1147 310 35 66-53 68 69 82M1173 310l-35 66 53 68-69 82"/>
+    </g>
+    <circle cx="1160" cy="206" r="11" fill="#ff8f73"/>
+    <!-- Cabin -->
+    <path fill="#0d2028" d="M1262 500h92v110h-92z"/><path fill="#173640" d="m1250 504 58-42 58 42z"/>
+    <path fill="#ffd3a8" d="M1282 518h20v20h-20zM1318 518h20v20h-20z"/>
+    <!-- Nearest hill runs into the page colour -->
+    <path fill="#0d2028" d="M0 668c220-50 420 6 640 4s420-96 800-70v120H0z"/>
+  </svg>
+
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top">Quiet Signal Games</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <!-- EDIT: homepage title and intro -->
+  <div class="wrap intro" id="top">
+    <h1>Quiet Signal Games</h1>
+    <p>Small Android games and apps from a one-person hobby studio. Made for fun, not for profit.</p>
+    <a class="button" href="#projects">See the projects</a>
+  </div>
+</header>
+
+<main>
+  <section class="wrap projects" id="projects">
+    <div class="bar">
+      <h2>Projects</h2>
+      <div id="filters" role="group" aria-label="Filter projects by status"></div>
+    </div>
+    <p id="sample-note" hidden>These are sample projects, shown until the real ones are added.</p>
+    <!-- Cards are built from js/projects.js -->
+    <div id="cards"></div>
+    <noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+  </section>
+
+  <section class="about" id="about">
+    <!-- EDIT: about text and email address -->
+    <div class="wrap">
+      <h2>One person, spare evenings, small games</h2>
+      <div>
+        <p>Quiet Signal Games is a hobby, not a company. I design and build small games and apps in my free time and share them on Google Play when they feel ready.</p>
+        <p>Found a bug, or have an idea? Write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Quiet Signal Games. This site uses no cookies and no tracking.</p>
+  <div id="policies"></div>
+</footer>
+
+<!-- The pop-up. Its content is filled in by js/site.js -->
+<dialog id="popup" aria-labelledby="popup-title"></dialog>
+
+<script src="js/projects.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
