@@ -64,6 +64,10 @@ nav a:hover { text-decoration: underline; }
 .row strong { font-size: 22px; font-weight: 600; }
 .tagline { color: var(--muted); }
 .status { padding: 3px 12px; border-radius: 14px; background: var(--panel); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.type { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px 3px 10px; border-radius: 14px; background: var(--text); color: var(--night); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.type svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.stage { position: relative; }
+.stage .type { position: absolute; top: 14px; left: 14px; }
 .status.live { background: var(--signal); color: var(--night); }
 
 /* About, support and footer */

@@ -23,6 +23,14 @@
     return `<span class="status ${esc(project.status)}">${esc(STATUS[project.status])}</span>`;
   }
 
+  // The "Game" or "App" label, with a gamepad or phone icon.
+  function typeBadge(project) {
+    const icon = project.type === "Game"
+      ? `<path d="M7 7h10a5 5 0 0 1 5 5.5c0 5-3.5 6-5.5 3.5h-9C5.5 18.5 2 17.5 2 12.5A5 5 0 0 1 7 7zM8 10v4M6 12h4M15.5 12h.01M18 12h.01"/>`
+      : `<path d="M8 2.5h8A1.5 1.5 0 0 1 17.5 4v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5zM11 18.5h2"/>`;
+    return `<span class="type"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>${esc(project.type)}</span>`;
+  }
+
   function formatDate(date) {
     return new Date(date + "T00:00").toLocaleDateString("en-GB", {
       day: "numeric", month: "short", year: "numeric"
@@ -37,6 +45,7 @@
       <a class="card" href="#${esc(project.id)}" data-id="${esc(project.id)}">
         <span class="stage${project.wide ? " wide" : ""}" style="background:${esc(project.color)}">
           <img src="${esc(shot.src)}" alt="${esc(shot.alt)}">
+          ${typeBadge(project)}
         </span>
         <span class="row"><strong>${esc(project.name)}</strong>${statusBadge(project)}</span>
         <span class="tagline">${esc(project.tagline)}</span>
@@ -132,7 +141,7 @@
         ${arrows}
       </div>
       <div class="details">
-        <p class="meta">${esc(project.type)} ${statusBadge(project)}</p>
+        <p class="meta">${typeBadge(project)} ${statusBadge(project)}</p>
         <h2 id="popup-title">${esc(project.name)}</h2>
         <p>${esc(project.description)}</p>
         <div class="links">${linksHtml(project)}</div>

@@ -4,6 +4,7 @@
   id           Short name for the link: lowercase letters, numbers and hyphens.
                yoursite/#rootbound opens that project directly.
                Do not use "top", "projects", "about" or "support".
+  type         "Game" or "App". Shown as a label on the card and in the pop-up.
   status       "live", "testing" or "development".
   color        Background colour behind the screenshots.
   screenshots  The first one is shown on the card.
