@@ -151,7 +151,7 @@
     });
   }
 
-  // The address decides what is open: #lantern-drift opens that project.
+  // The address decides what is open: #rootbound opens that project.
   // This makes projects shareable and lets the Back button close the pop-up.
   function syncWithAddress() {
     const project = PROJECTS.find(p => p.id === location.hash.slice(1));

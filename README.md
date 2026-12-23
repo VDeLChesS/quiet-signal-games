@@ -33,7 +33,16 @@ Plain HTML, CSS and JavaScript. Nothing to install or build. Open `index.html` i
 }
 ```
 
-3. Delete the sample projects. The "sample projects" note disappears with the last one.
+## Replace a cover with real screenshots
+
+Put the images in the project's folder and list them, first one first:
+
+```js
+screenshots: [
+  { src: "images/rootbound/1.png", alt: "What the picture shows" },
+  { src: "images/rootbound/2.png", alt: "What the picture shows" }
+]
+```
 
 ## Release a project
 
